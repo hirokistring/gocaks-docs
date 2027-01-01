@@ -2,8 +2,6 @@
 
 ![Title Logo](pics/gocaks-logo.png)
 
-> **GoCAKs** - **G**ame **o**f **C**ellular **A**utomata for **K**id**s**
->
 > **_Coding Battle Game_**
 
 Welcome to the official documentation repository for the **_GoCAKs_** game!
