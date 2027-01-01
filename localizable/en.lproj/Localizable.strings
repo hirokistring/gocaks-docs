@@ -8,7 +8,6 @@
 "roots.settings" = "Settings";
 
 "games.title" = "**GoCAKs**";
-"games.abbrev" = "**G**ame **o**f **C**ellular **A**utomata for **K**id**s**";
 
 "games.speedrun" = "Speed Run";
 "games.creative" = "Creative Mode";
@@ -232,8 +231,8 @@
 "help.games.title" = "The Games";
 
 "help.games.1" = "The GoCAKs";
-"help.games.1-1" = "GoCAKs /goʊ-kɜrks/ is\n***G***ame of ***C***ellular ***A***utomaton for ***K***id***s***";
-"help.games.1-2" = "The **cellular automaton** mentioned here is something like a computer program.";
+"help.games.1-1" = "GoCAKs is a brand-new programming battle game where cellular automata you build yourself compete for survival.";
+"help.games.1-2" = "The **cellular automaton** mentioned here is something like a computer program made by combining simple instructions.";
 "help.games.1-3" = "In this version of GoCAKs, you play by manipulating a piece called **PENTAN** (a cellular automaton) in a world represented on a 2D grid like a Chess board. The PENTAN moves according to a pre-given program.";
 
 "help.games.2" = "GoCAKs as a fundamental programming learning tool";

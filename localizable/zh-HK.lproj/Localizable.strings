@@ -8,7 +8,6 @@
 "roots.settings" = "設定";
 
 "games.title" = "**GoCAKs**";
-"games.abbrev" = "**G**ame **o**f **C**ellular **A**utomata for **K**id**s**";
 
 "games.speedrun" = "快速過關";
 "games.creative" = "創意模式";
@@ -230,8 +229,8 @@
 "help.games.title" = "遊戲";
 
 "help.games.1" = "GoCAKs 遊戲";
-"help.games.1-1" = "GoCAKs /goʊ-kɜrks/ 是\n***G***ame of ***C***ellular ***A***utomaton for ***K***id***s*** 的縮寫";
-"help.games.1-2" = "這裡提到的 **cellular automaton** 是指一種類似於計算機程式的模型.";
+"help.games.1-1" = "《GoCAKs》是一款全新的程式設計對戰遊戲，由你親手編寫的細胞自動機將展開生存競爭。";
+"help.games.1-2" = "這裡提到的**細胞自動機**類似於由簡單指令組合而成的計算機程式。";
 "help.games.1-3" = "在這個版本的 GoCAKs 裡, 您會操作一個名為 **PENTAN** 的棋子, 這棋子在一個2D的網格世界上移動, 網格類似於國際象棋的棋盤. PENTAN 會根據事先設定的程式碼移動.";
 
 "help.games.2" = "GoCAKs 作為初級編程學習工具";
